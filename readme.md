@@ -4,13 +4,13 @@ This project aims to make Linux Mint 22 Cinnamon feel familiar to Windows users,
 
 ## Scripts
 
-Run the scripts from the repository root as your regular user in a Cinnamon desktop session. Install Flameshot before applying the tweaks. The Task Manager setup requires Flatpak with Flathub configured.
-
 | Script | What it does |
 | --- | --- |
-| [install_all.sh](install_all.sh) | Runs the desktop tweaks and the Task Manager setup. |
-| [tweaks.sh](tweaks.sh) | Applies the Cinnamon panel, window, and screenshot tweaks. |
-| [alternatives.sh](alternatives.sh) | Installs Mission Center if needed and adds a Task Manager launcher and keyboard shortcut. |
+| [install_all.sh](install_all.sh) | Runs the desktop tweaks, Task Manager setup, Wine setup, and local IPv6 gateway check. |
+| [tweaks.sh](tweaks.sh) | Applies Cinnamon panel, window, screenshot, and font tweaks. |
+| [alternatives.sh](alternatives.sh) | Sets up Mission Center as Task Manager. |
+| [scripts/wine-exe.sh](scripts/wine-exe.sh) | Makes `.exe` files run in Wine on double-click and shows their embedded icons. |
+| [scripts/zyxel-ipv6-fix-generic.sh](scripts/zyxel-ipv6-fix-generic.sh) | Adds workaround to IPv6 with Zyxel routers in case it does not work |
 
 ## Windows apps and Linux alternatives
 

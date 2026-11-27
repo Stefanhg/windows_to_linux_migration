@@ -12,6 +12,10 @@ has_inter_regular() {
 }
 
 if ! has_inter_regular; then
+    if ! command -v sudo >/dev/null 2>&1; then
+        printf 'sudo is required to install the font packages.\n' >&2
+        exit 1
+    fi
     sudo apt-get update
     sudo apt-get install -y fontconfig fonts-inter
 fi
